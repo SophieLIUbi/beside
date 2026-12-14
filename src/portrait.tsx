@@ -12,7 +12,9 @@ export function Portrait({ id, size = 64 }: FaceProps) {
       {id === "eli" && <Eli />}
       {id === "helen" && <Helen />}
       {id === "sam" && <Sam />}
-      {id !== "eli" && id !== "helen" && id !== "sam" && <Maya />}
+      {id === "mochi" && <Mochi />}
+      {id === "reed" && <Reed />}
+      {id !== "eli" && id !== "helen" && id !== "sam" && id !== "mochi" && id !== "reed" && <Maya />}
     </svg>
   );
 }
@@ -118,6 +120,61 @@ function Sam() {
       />
       <circle cx="26" cy="56" r="2" fill="#e7a090" opacity="0.75" />
       <circle cx="54" cy="56" r="2" fill="#e7a090" opacity="0.75" />
+    </>
+  );
+}
+
+function Mochi() {
+  return (
+    <>
+      <circle cx="40" cy="40" r="40" fill="#c47a3a" />
+      <ellipse cx="40" cy="48" rx="18" ry="16" fill="#e8b989" />
+      <path d="M18 34c2-14 10-22 18-18 2 6 2 12 0 16-6 2-12 4-18 2z" fill="#d4924a" />
+      <path d="M62 34c-2-14-10-22-18-18-2 6-2 12 0 16 6 2 12 4 18 2z" fill="#d4924a" />
+      <path d="M20 36c4-4 8-6 12-4-2 6-6 10-12 10v-6z" fill="#f0d2b0" />
+      <path d="M60 36c-4-4-8-6-12-4 2 6 6 10 12 10v-6z" fill="#f0d2b0" />
+      <ellipse cx="40" cy="52" rx="10" ry="8" fill="#f3d7b8" />
+      <ellipse cx="33" cy="48" rx="2.2" ry="2.6" fill="#2a211c" />
+      <ellipse cx="47" cy="48" rx="2.2" ry="2.6" fill="#2a211c" />
+      <path d="M38 54h4l-2 3z" fill="#c46a4a" />
+      <path
+        d="M28 52c4 1 6 1 8 0M44 52c4 1 6 1 8 0"
+        fill="none"
+        stroke="#8a5a38"
+        strokeWidth="1.2"
+        strokeLinecap="round"
+      />
+      <path
+        d="M36 58c1.5 1.5 6.5 1.5 8 0"
+        fill="none"
+        stroke="#8a5a38"
+        strokeWidth="1.3"
+        strokeLinecap="round"
+      />
+    </>
+  );
+}
+
+function Reed() {
+  return (
+    <>
+      <circle cx="40" cy="40" r="40" fill="#4a5560" />
+      <circle cx="40" cy="48" r="19" fill="#d7c4b0" />
+      <path d="M18 40c3-16 12-24 22-24s19 8 22 24c-6-8-14-10-22-10s-16 2-22 10z" fill="#2a3036" />
+      <path d="M22 38c6 2 10 1 14-2 4 3 10 4 16 1 0 5-1 9-2 12H24c-1-3-2-7-2-11z" fill="#2a3036" />
+      <path d="M30 47h5M45 47h5" stroke="#1c2228" strokeWidth="1.5" strokeLinecap="round" />
+      <circle cx="33" cy="51" r="1.4" fill="#1c2228" />
+      <circle cx="48" cy="51" r="1.4" fill="#1c2228" />
+      <path
+        d="M35 59c2 1.2 8 1.2 10 0"
+        fill="none"
+        stroke="#8d6a52"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+      />
+      <path d="M24 70h32v6H24z" fill="#2f3840" />
+      <path d="M36 64h8v8h-8z" fill="#d7c4b0" />
+      <path d="M28 44h6M46 44h6" stroke="#9aa3ab" strokeWidth="1.2" strokeLinecap="round" opacity="0.9" />
     </>
   );
 }
