@@ -128,7 +128,7 @@ function Mochi() {
   return (
     <>
       <circle cx="40" cy="40" r="40" fill="#c47a3a" />
-      <g transform="translate(0 -5)">
+      <g transform="translate(0 -7)">
         <ellipse cx="40" cy="48" rx="18" ry="16" fill="#e8b989" />
         <path d="M18 34c2-14 10-22 18-18 2 6 2 12 0 16-6 2-12 4-18 2z" fill="#d4924a" />
         <path d="M62 34c-2-14-10-22-18-18-2 6-2 12 0 16 6 2 12 4 18 2z" fill="#d4924a" />
@@ -161,7 +161,7 @@ function Reed() {
   return (
     <>
       <circle cx="40" cy="40" r="40" fill="#4a5560" />
-      <g transform="translate(0 -4)">
+      <g transform="translate(0 -8)">
         <circle cx="40" cy="48" r="19" fill="#d7c4b0" />
         <path d="M18 40c3-16 12-24 22-24s19 8 22 24c-6-8-14-10-22-10s-16 2-22 10z" fill="#2a3036" />
         <path d="M22 38c6 2 10 1 14-2 4 3 10 4 16 1 0 5-1 9-2 12H24c-1-3-2-7-2-11z" fill="#2a3036" />
