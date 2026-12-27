@@ -301,8 +301,14 @@ button { cursor: pointer; }
   box-shadow: 0 10px 30px rgba(60, 40, 20, 0.04);
 }
 
-.card .portrait {
+.portrait {
+  display: block;
   flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.card .portrait {
   margin-top: 0.15rem;
 }
 
